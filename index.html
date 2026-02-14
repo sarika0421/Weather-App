@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="app.css">
+    
+</head>
+<body>
+<header id="header">
+    <h1>Weather app</h1>
+</header>
+<section id="first">
+   
+    <input type = "text" id="box" placeholder="Enter your city">
+    <button>click me!</button>
+</section>
+
+<section class="card">
+    <h2 class="city">City name</h2>
+    <div class="wearther-main">
+        <div class="temperature">
+            <span class="temp-value">25</span> 
+            <span class="temp-unit">°C</span>
+            <div class="weather-icon">
+                <img src="" alt="Weather Icon">
+            </div>
+        </div>
+    </div>
+
+    <p class="weather-condition">Clear Sky</p>
+    <div class="weather-details">
+
+        <div class="details">
+            <span >Humidity</span>
+            <span class="label">65%</span>
+        </div>
+        <div class="details">
+            <span>Wind</span>
+            <span class="value">12 km/h</span>
+        </div>
+
+    </div>
+</section>
+<footer class="foot">
+    <p>Weather data from OpenWeatherMap</p>
+</footer>
+
+
+<script src="app.js"></script>
+</body>
+</html>
